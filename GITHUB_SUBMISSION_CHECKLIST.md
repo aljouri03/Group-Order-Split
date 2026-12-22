@@ -1,12 +1,12 @@
 # GitHub submission checklist
 
-1. Keep one team repository and add all four GitHub accounts as collaborators.
-2. Create one GitHub issue for each person's assigned task. Each member creates her own branch from her issue.
-3. Each person makes at least two meaningful commits on her own branch. Do not commit directly to `main`.
-4. Open one pull request per branch using `.github/pull_request_template.md`.
-5. A different teammate reviews and approves each pull request before merge. Never approve or merge your own pull request.
-6. Add at least two review comments. Each starts with `Must fix`, `Suggestion`, or `Question`, and gives a reason.
-7. Danah creates the bug issue, labels it `bug`, and includes the test case, wrong line, expected result, and actual result.
-8. Salma's fix commit message starts with `Fix:` and her pull request includes `Closes #<bug-issue-number>`.
-9. After all pull requests are merged and tests pass, publish release `v1.0.0` from `main`.
-10. Add the actual GitHub repository URL to the workbook and submit the workbook plus repository link by 24-12-2026.
+1. Keep one team repository and add all four GitHub accounts as collaborators with suitable write access.
+2. Each member completes her assigned contribution on her own branch and uses her own GitHub account.
+3. Each member opens a pull request that accurately describes the actual changes and links the relevant issue.
+4. A teammate reviews each pull request before it is merged when a reviewer is available. Never claim a review or approval that did not happen.
+5. Run the full test suite from the repository root using `python -m pytest -v` and record the actual result.
+6. Confirm README, team roles, and project documentation match the final implementation.
+7. Publish release `v1.0.0` from `main` only after the remaining team work is complete and tests pass.
+8. Add the actual GitHub repository URL to the course workbook and submit the workbook plus repository link by 24-12-2026.
+
+Note: The original order-status threshold scenario is documented in `BUG_ISSUE.md`. The main branch already contains the correct `MIN_ORDER_SAR` comparison; do not claim a new code fix for that scenario. Salma's PR #5 is documentation-only and is not required for the implementation.
