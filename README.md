@@ -13,6 +13,10 @@ Group Order Split helps 2 to 6 people place one online group order worth at leas
 5. When the updated order subtotal is SAR 100 or more, its status is `ready`.
 6. A delivery-share calculation must reject a group size of zero or less.
 
+## Order status threshold
+
+`order_status` compares the remaining order total against `MIN_ORDER_SAR` (100 SAR), not `MIN_PEOPLE`. A total of 99 SAR is `on_hold`, while 100 SAR is `ready`. Run the boundary tests with `python -m pytest -v`.
+
 ## How to use the Python project
 
 1. Install Python 3.9 or later.
