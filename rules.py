@@ -16,7 +16,9 @@ def can_create(people: int, total_sar: int) -> bool:
 
 
 def person_share(items_sar: int, delivery_sar: int, people: int) -> float:
-    """Return what one person pays: her own items plus an equal part of delivery."""
+    """Return one person's item cost plus an equal share of delivery."""
+    if people <= 0:
+        raise ValueError("people must be greater than zero")
     return items_sar + delivery_sar / people
 
 

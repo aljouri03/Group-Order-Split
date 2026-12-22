@@ -2,6 +2,6 @@ Install pytest:
 python -m pip install pytest
 
 Run the tests from this folder:
-python -m pytest -q
+python -m pytest -v
 
-Expected result: 4 passed.
+Expected result: 7 passed.
