@@ -18,3 +18,6 @@ Group Order Split helps 2 to 6 people place one online group order worth at leas
 - Salma Almutawah (@salmathesalad) — Software Developer
 - Danah Algarni (@2wull) — QA Tester
 - Joory Almutahar (@Joory5464) — QA Engineer
+
+## Order status threshold
+`order_status` compares the remaining order total against `MIN_ORDER_SAR` (100 SAR), not `MIN_PEOPLE`. A total of 99 SAR is `on_hold`, while 100 SAR is `ready`. The boundary tests can be run with `python -m pytest -q`.
