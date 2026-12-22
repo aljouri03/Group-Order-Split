@@ -36,10 +36,17 @@ Help a group of 2–6 people place a combined order worth at least SAR 100, spli
 - [x] Document business rules and acceptance criteria in README.
 - [x] Document team members and roles.
 - [x] Maintain the team submission checklist.
-- [ ] Confirm each teammate has accepted repository access.
-- [ ] Review the teammates' actual pull requests.
+- [x] Merge Product Owner PR #6.
+- [x] Add delivery-share validation and tests in PR #8.
+- [x] Run the updated tests locally: 7 passed.
+- [x] Align team task documentation with the verified code.
+- [x] Close the redundant Salma threshold PR #5 and issue #4 after copying its useful documentation into README.
+- [x] Remove the duplicate root-level pull request template.
+- [x] Create QA task issue #9 for Danah (assignment is blocked until repository access is corrected).
+- [ ] Confirm each teammate has accepted repository write access.
+- [ ] Review Joory and Danah's actual pull requests.
 - [ ] Confirm the final workbook includes the real repository URL.
-- [ ] Confirm tests pass and the team publishes the approved release.
+- [ ] Publish the approved release after all team work is merged and tests pass.
 
 ## Important
 This document records the Product Owner's project definition and coordination tasks. Teammate contributions, code reviews, and approvals must be performed by the named teammates themselves.
