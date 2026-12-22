@@ -1,0 +1,7 @@
+Install pytest:
+python -m pip install pytest
+
+Run the tests from this folder:
+python -m pytest -q
+
+Expected result: 4 passed.
