@@ -4,4 +4,4 @@ python -m pip install pytest
 Run the complete test suite from the repository root:
 python -m pytest -v
 
-Expected result after the QA boundary cases are added: 9 passed.
+Expected result: 9 passed.
