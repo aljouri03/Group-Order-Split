@@ -4,14 +4,16 @@ from rules import can_create, order_status, person_share
 
 # can_create(people, total_sar) -> True or False
 LIMIT_CASES = [
-    (2, 100, True),  # TC1: minimum allowed people and minimum order
-    (7, 100, False),  # TC2: one above the maximum people limit
+    (1, 100, False),  # Below minimum group size
+    (2, 100, True),   # Minimum allowed group size
+    (6, 100, True),   # Maximum allowed group size
+    (7, 100, False),  # Above maximum group size
 ]
 
 # order_status(total_sar) -> "ready" or "on_hold"
 SPECIAL_CASES = [
-    (99, "on_hold"),  # TC3: just below the minimum order
-    (100, "ready"),  # TC4: exactly at the minimum order
+    (99, "on_hold"),  # Just below the minimum order
+    (100, "ready"),   # Exactly at the minimum order
 ]
 
 
