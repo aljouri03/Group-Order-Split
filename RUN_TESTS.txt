@@ -1,7 +1,7 @@
 Install pytest:
 python -m pip install pytest
 
-Run the tests from this folder:
+Run the complete test suite from the repository root:
 python -m pytest -v
 
-Expected result: 7 passed.
+Expected result after the QA boundary cases are added: 9 passed.
