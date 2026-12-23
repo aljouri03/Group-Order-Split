@@ -24,12 +24,12 @@ Help a group of 2–6 people place a combined order worth at least SAR 100, spli
 
 ## Team and responsibilities
 
-| Student | Username | Role |
-|---|---|---|
-| Aljouri Alhawaj | @aljouri03 | Product Owner |
-| Salma Almutawah | @salmathesalad | Software Developer |
-| Danah Algarni | @2wull | QA Tester |
-| Joory Almutahar | @Joory5464 | QA Engineer |
+| Student | Username | Role | Status |
+|---|---|---|---|
+| Aljouri Alhawaj | @aljouri03 | Product Owner | Completed |
+| Salma Almutawah | @salmathesalad | Software Developer | Completed |
+| Danah Algarni | @2wull | QA Tester | Completed — PR #11 merged |
+| Joory Almutahar | @Joory5464 | QA Engineer | Remaining contribution: final QA review and PR |
 
 ## Product Owner completion checklist
 - [x] Confirm Scenario B and the product goal.
@@ -40,13 +40,12 @@ Help a group of 2–6 people place a combined order worth at least SAR 100, spli
 - [x] Add delivery-share validation and tests in PR #8.
 - [x] Run the updated tests locally: 7 passed.
 - [x] Align team task documentation with the verified code.
-- [x] Close the redundant Salma threshold PR #5 and issue #4 after copying its useful documentation into README.
-- [x] Remove the duplicate root-level pull request template.
-- [x] Create QA task issue #9 for Danah (assignment is blocked until repository access is corrected).
-- [ ] Confirm each teammate has accepted repository write access.
-- [ ] Review Joory and Danah's actual pull requests.
-- [ ] Confirm the final workbook includes the real repository URL.
-- [ ] Publish the approved release after all team work is merged and tests pass.
+- [x] Close the redundant Salma threshold PR #5 and issue #4 after preserving the useful threshold explanation in README.
+- [x] Danah completed QA bug documentation in PR #11; merged.
+- [x] Confirm the current main branch contains the correct order-status threshold and delivery-share validation.
+- [ ] Complete Joory's remaining QA contribution and verify the full final submission against the workbook rubric.
+- [ ] Confirm the final workbook is filled and includes the repository URL.
+- [ ] Publish release v1.0.0 after the remaining team work is complete and final checks pass.
 
 ## Important
-This document records the Product Owner's project definition and coordination tasks. Teammate contributions, code reviews, and approvals must be performed by the named teammates themselves.
+This document records the Product Owner's project definition and coordination tasks. Teammate contributions, code reviews, and approvals are recorded only when they actually appear in GitHub.
