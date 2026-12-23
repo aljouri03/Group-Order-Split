@@ -28,15 +28,15 @@ Group Order Split helps 2 to 6 people place one online group order worth at leas
 6. A delivery-share calculation rejects a group size of zero or less.
 
 ## Order status threshold
-`order_status` compares the remaining order total against `MIN_ORDER_SAR` (100 SAR), not `MIN_PEOPLE`. A total of 99 SAR is `on_hold`, while 100 SAR is `ready`. Run the boundary tests with `python -m pytest -v`.
+`order_status` compares the remaining order total against `MIN_ORDER_SAR` (100 SAR), not `MIN_PEOPLE`. A total of 99 SAR is `on_hold`, while 100 SAR is `ready`.
 
 ## Project files
 - `rules.py` — implementation of the group-order business rules.
 - `test_rules.py` — automated tests for the rules and boundary cases.
-- `BUG_ISSUE.md` — explanation of the original order-status defect scenario and expected behavior.
-- `RELEASE_NOTES_v1.0.0.md` — release notes draft.
+- `BUG_ISSUE.md` — explanation of the reported order-status defect scenario and expected behavior.
+- `RELEASE_NOTES_v1.0.0.md` — summary of the completed project.
 - `GITHUB_SUBMISSION_CHECKLIST.md` — team workflow and submission checklist.
-- `TEAM_TASKS.md` — division of responsibilities.
+- `TEAM_TASKS.md` — division and completion status of responsibilities.
 
 ## Version
-Target release: `v1.0.0`. Publish the release only after the team has reviewed the work and the tests pass.
+Project version: `v1.0.0`. The repository main branch includes the completed QA boundary tests. Run the test suite before submission.
