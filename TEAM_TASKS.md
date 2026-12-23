@@ -2,19 +2,22 @@
 
 ## Aljouri Alhawaj — @aljouri03 — Product Owner
 - Confirm Scenario B, product goal, business rules, and acceptance criteria.
-- Maintain project overview and submission checklist.
+- Maintain the project overview, README, workbook, and submission checklist.
 - Coordinate the final repository and workbook submission.
+- Implement and verify the delivery-share validation added in PR #8.
 
 ## Salma Almutawah — @salmathesalad — Software Developer
-- Verify the existing implementation and document the order-status threshold behavior.
-- No artificial bug fix is required because the correct threshold comparison already exists on main.
+- Verify the existing order-status implementation and threshold behavior.
+- The correct comparison against MIN_ORDER_SAR is already present on main.
+- Her earlier PR #5 was closed as redundant because the implementation was already correct; the useful threshold explanation is documented in README.md.
 
 ## Danah Algarni — @2wull — QA Tester
-- Complete the assigned QA contribution.
-- Add meaningful test coverage or test documentation and open a pull request for her own work.
+- Completed the QA bug report in PR #11.
+- Documented the order_status(99) scenario, incorrect historical comparison, and expected on_hold result.
+- PR #11 has been merged into main.
 
 ## Joory Almutahar — @Joory5464 — QA Engineer
-- Complete the assigned test-case contribution.
-- Review edge cases, run the test suite, document actual results, and open a pull request for her own work.
+- Remaining assigned contribution: review the existing test cases, add any meaningful non-duplicate QA coverage or test documentation, run the full test suite, record the actual result, and submit her own pull request.
+- The four original boundary cases and delivery-share validation cases are already present in test_rules.py, so she should not duplicate them.
 
-Each member must make her own commits and reviews using her own GitHub account. Do not claim work that someone did not perform.
+Each member's contribution is recorded from the repository history. Do not claim a teammate review or approval unless GitHub records it.
