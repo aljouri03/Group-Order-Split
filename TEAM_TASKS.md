@@ -17,7 +17,8 @@
 - PR #11 has been merged into main.
 
 ## Joory Almutahar — @Joory5464 — QA Engineer
-- Remaining assigned contribution: review the existing test cases, add any meaningful non-duplicate QA coverage or test documentation, run the full test suite, record the actual result, and submit her own pull request.
-- The four original boundary cases and delivery-share validation cases are already present in test_rules.py, so she should not duplicate them.
+- A branch named joory5464-test-cases exists with one commit.
+- That commit adds a verification comment; it does not add new test cases because the four boundary cases were already present in main.
+- No pull request has been opened from this branch. Her QA Engineer contribution is not complete in the repository workflow.
 
 Each member's contribution is recorded from the repository history. Do not claim a teammate review or approval unless GitHub records it.
