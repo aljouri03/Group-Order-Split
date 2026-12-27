@@ -2,10 +2,12 @@
 
 Related: #10, #5, #8, #11, #7.
 
-## Findings
-Issue #10 records the original comparison `if total_sar < MIN_PEOPLE:`. With MIN_PEOPLE = 2, an order of 99 SAR incorrectly returns `ready`. The required correction is `if total_sar < MIN_ORDER_SAR:` (100 SAR).
+## Findings — two distinct historical artifacts
 
-The earliest project upload inspected, commit `1d1c736b82a5b17cdafa8da72208c35c8dfe63b7`, already contains the corrected line. PR #5 was documentation-only and closed unmerged as redundant. PR #11 was merged as historical QA documentation, not a production fix. Issue #10 is already closed. There is no genuine threshold change left to make on main. The teacher's original ZIP was not independently available in this audit; the historical line is supported by issue #10 and the supplied assignment description.
+- **Original student starter ZIP:** According to the reviewer's inspection of the ZIP, its `rules.py` contained `if total_sar < MIN_PEOPLE:`. This is the original production bug recorded in issue #10. With `MIN_PEOPLE = 2`, a 99 SAR order incorrectly returns `ready` instead of `on_hold`.
+- **Initial GitHub repository upload:** Commit `1d1c736b82a5b17cdafa8da72208c35c8dfe63b7` already contained `if total_sar < MIN_ORDER_SAR:` (100 SAR). The correction was therefore already present when the repository was initially uploaded, not introduced by a later PR.
+
+PR #5 was closed without merging. PR #11 was merged as historical QA documentation; it did not introduce the original production threshold fix. Issue #10 is already closed. PR #17 documents the historical bug and teacher feedback only; it does not introduce a new production fix. The working threshold must remain unchanged.
 
 ## Actual test execution (2026-12-27)
 The two Python files retrieved from main were copied into an isolated local directory. `git hash-object` matched the GitHub blob IDs exactly:
