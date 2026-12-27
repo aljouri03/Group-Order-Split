@@ -1,5 +1,11 @@
 # Group Order Split
 
+## Problem statement
+People who place one online order together may find that the group no longer meets the store minimum when a member leaves. They also need delivery costs to be shared fairly. This happens when friends or family combine items for an online purchase and a member withdraws before the order is completed. The selected scenario allows 2–6 people per order and requires a minimum subtotal of SAR 100.
+
+## Goal
+Keep every accepted group order within the 2–6 person limit and at or above the SAR 100 minimum subtotal. When a member leaves and the remaining subtotal is below SAR 100, the order must be placed on hold. Divide the delivery fee equally among the remaining members.
+
 ## About
 Group Order Split helps 2 to 6 people place one online group order worth at least SAR 100, share the delivery cost equally, and put the order on hold if someone leaves and the total drops below SAR 100.
 
@@ -30,13 +36,10 @@ Group Order Split helps 2 to 6 people place one online group order worth at leas
 ## Order status threshold
 `order_status` compares the remaining order total against `MIN_ORDER_SAR` (100 SAR), not `MIN_PEOPLE`. A total of 99 SAR is `on_hold`, while 100 SAR is `ready`.
 
-## Project files
-- `rules.py` — implementation of the group-order business rules.
-- `test_rules.py` — automated tests for the rules and boundary cases.
-- `BUG_ISSUE.md` — explanation of the reported order-status defect scenario and expected behavior.
-- `RELEASE_NOTES_v1.0.0.md` — summary of the completed project.
-- `GITHUB_SUBMISSION_CHECKLIST.md` — team workflow and submission checklist.
-- `TEAM_TASKS.md` — division and completion status of responsibilities.
+## Project modules
+- `rules.py` — checks group eligibility, calculates a person's share, and determines order status.
+- `test_rules.py` — runs automated tests for the business rules and boundary cases.
+- `order_summary.py` — formats the order information and current status as a readable summary.
 
 ## Version
-Project version: `v1.0.0`. The repository main branch includes the completed QA boundary tests. Run the test suite before submission.
+Project version: `v1.0.0`. Run the test suite before submission.
