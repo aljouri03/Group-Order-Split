@@ -35,3 +35,9 @@ PR #16 has an APPROVED review by Joory5464, explicitly without independent
 test execution. PR #17 is open and reports Salma's historical reproduction;
 no submitted reviews were returned at inspection. Its claims are not our
 independent execution. No new production threshold fix is present in that PR.
+## Clean Checkout Verification (PR #18)
+- **Branch:** `qa/subtotal-regression`
+- **Commit SHA Tested:** `14eb086264f0e7bd2fc0ac606aa05c49cdda9ce6`
+- **Command Executed:** `py -m pytest -v`
+- **Result:** `16 passed in 0.07s`
+- **Source Confirmation:** Confirmed that the test files (`test_qa_scenarios.py` and `test_rules.py`) were executed directly from a clean checkout of the actual PR #18 branch (`qa/subtotal-regression`) fetched from `https://github.com/aljouri03/Group-Order-Split.git`, not from manually copied or reconstructed files.
