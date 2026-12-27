@@ -1,7 +1,10 @@
 # Group Order Split
 
-## About
-Group Order Split helps 2 to 6 people place one online group order worth at least SAR 100, share the delivery cost equally, and put the order on hold if someone leaves and the total drops below SAR 100.
+## Problem statement
+People who want to order from an online store together need a simple way to create a group order, check whether the group and minimum subtotal are valid, and divide the delivery fee fairly. The system must support groups of 2 to 6 people, require a combined item subtotal of at least SAR 100, calculate each person's item cost plus an equal share of delivery, and place an order on hold if the remaining subtotal falls below SAR 100.
+
+## Goal
+The goal of Group Order Split is to help 2–6 people place one valid shared online order, calculate each person's fair payment, and prevent an order from proceeding when its remaining subtotal is below SAR 100.
 
 ## How to use it
 1. Open the project folder and make sure Python 3.9 or later is installed.
