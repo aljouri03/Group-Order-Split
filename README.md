@@ -1,7 +1,7 @@
 # Group Order Split
 
 ## Problem statement
-People who place one online order together may find that the group no longer meets the store minimum when a member leaves. They also need delivery costs to be shared fairly. This happens when friends or family combine items for an online purchase and a member withdraws before the order is completed. The selected scenario allows 2–6 people per order and requires a minimum subtotal of SAR 100.
+People who place one online order together may find that the group no longer meets the store minimum when a member leaves. They also need delivery costs to be shared fairly. This happens when friends or family combine items for an online purchase and a member withdraws before the order is completed. The selected scenario allows 2–6 people per order and requires a minimum subtotal of SAR 100. The goal is zero accepted orders below SAR 100 and 100% of delivery fees divided equally among the remaining members.
 
 ## Goal
 Keep every accepted group order within the 2–6 person limit and at or above the SAR 100 minimum subtotal. When a member leaves and the remaining subtotal is below SAR 100, the order must be placed on hold. Divide the delivery fee equally among the remaining members.
